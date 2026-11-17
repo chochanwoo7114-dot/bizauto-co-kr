@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bizauto.co.kr/sitemap.xml
