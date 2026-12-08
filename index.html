@@ -1631,8 +1631,47 @@ html body #webmall .wm-niche li{border-left:4px solid var(--brand,#1F9D57);backg
 html body #webmall .wm-niche b{display:block;color:#14202c}
 html[data-theme=dark] body #webmall .wm-promise li,html[data-theme=dark] body #webmall .wm-niche li{background:#16202a;color:#cfd9e2;border-color:#2c3a48}
 html[data-theme=dark] body #webmall .wm-promise b,html[data-theme=dark] body #webmall .wm-niche b{color:#f2f6fa}
+html body #webmall .wm-kit-lead{margin:0 0 12px;color:#4a5a6a}
+html body #webmall .wm-kit{border:1px solid #d7dee6;border-radius:16px;background:#fbfcfd;padding:18px;color:#14202c}
+html body #webmall .wm-kit-ctrl{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;margin-bottom:14px}
+html body #webmall .wm-kit-ctrl>label{display:flex;flex-direction:column;gap:5px;font-weight:700;font-size:.9rem}
+html body #webmall .wm-kit select,html body #webmall .wm-kit input[type=text],html body #webmall .wm-kit input:not([type]),html body #webmall .wm-kit textarea{font:inherit;padding:9px 10px;border:1px solid #c5ced8;border-radius:9px;background:#fff;color:#14202c;min-width:220px}
+html body #webmall .wm-kit-tier{display:flex;flex-wrap:wrap;gap:8px}
+html body #webmall .wm-kit-tier label{border:1px solid #c5ced8;border-radius:99px;padding:8px 14px;background:#fff;font-size:.9rem;cursor:pointer}
+html body #webmall .wm-kit-tier label:has(input:checked){border-color:var(--brand,#1F9D57);background:#e8f6ec;font-weight:700}
+html body #webmall .wm-kit-body{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){html body #webmall .wm-kit-body{grid-template-columns:1fr}}
+html body #webmall .wm-kit h4{margin:14px 0 6px;font-size:1rem}
+html body #webmall .wm-kit-prod{border:2px solid var(--brand,#1F9D57);border-radius:12px;padding:12px 14px;background:#fff;display:flex;flex-direction:column;gap:3px}
+html body #webmall .wm-kit-prod small{color:#5b6b7b}
+html body #webmall .wm-kit-prod .rec{color:var(--brand,#1F9D57)}
+html body #webmall .wm-kit-prod strong{font-size:1.1rem}
+html body #webmall .wm-kit-prod .pr{font-size:1.45rem;font-weight:800}
+html body #webmall .wm-kit-prod .pr em{font-style:normal;font-size:.85rem;font-weight:600;color:#5b6b7b}
+html body #webmall .wm-kit-prod .tm{font-size:.85rem;color:#5b6b7b}
+html body #webmall .wm-kit-opts{list-style:none;margin:0;padding:0;font-size:.9rem}
+html body #webmall .wm-kit-opts li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed #e2e8ee}
+html body #webmall .wm-kit-opts span{white-space:nowrap;color:#24323f;font-weight:600}
+html body #webmall .wm-kit-opts i{font-style:normal;font-size:.75rem;background:#e8f6ec;color:#1d4a2e;border-radius:99px;padding:1px 7px}
+html body #webmall .wm-kit-total{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#14202c;color:#fff}
+html body #webmall .wm-kit-total b{font-size:1.2rem}
+html body #webmall .wm-kit-total small{color:#c9d3dc}
+html body #webmall .wm-kit-list{margin:0;padding-left:22px;font-size:.9rem;line-height:1.5}
+html body #webmall .wm-kit-list li{padding:3px 0}
+html body #webmall .wm-kit-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+html body #webmall .wm-kbtn{font:inherit;font-weight:700;padding:10px 14px;border-radius:10px;border:0;background:#14202c;color:#fff;cursor:pointer}
+html body #webmall .wm-kbtn.pri{background:var(--brand,#1F9D57)}
+html body #webmall .wm-kbtn:focus-visible,html body #webmall .wm-kit input:focus-visible,html body #webmall .wm-kit select:focus-visible,html body #webmall .wm-kit textarea:focus-visible{outline:3px solid #f5b400;outline-offset:2px}
+html body #webmall .wm-kit-fine{font-size:.82rem;color:#5b6b7b;margin:10px 0 0;line-height:1.6}
+html body #webmall .wm-fix-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+html body #webmall .wm-fix-form label{display:flex;flex-direction:column;gap:5px;font-size:.88rem;font-weight:600}
+html body #webmall .wm-fix-form .wide{grid-column:1/-1}
+html body #webmall .wm-fix-form input,html body #webmall .wm-fix-form textarea,html body #webmall .wm-fix-form select{min-width:0!important;width:100%;box-sizing:border-box}
+html body #webmall .wm-kit-log{margin:8px 0 0;padding-left:18px;font-size:.85rem}
+html[data-theme=dark] body #webmall .wm-kit,html[data-theme=dark] body #webmall .wm-kit-prod,html[data-theme=dark] body #webmall .wm-kit-tier label{background:#16202a;color:#e7edf3;border-color:#2c3a48}
+html[data-theme=dark] body #webmall .wm-kit-opts span{color:#e7edf3}
 </style>
-<section class="sec" id="webmall" data-corner="webmall" data-search-title="AI 홈페이지 제작 · 업종 맞춤 · 맞춤 시스템 · 팀 구독 · 랜딩페이지 · 기업 홈페이지 · 자동화 홈페이지 · 관리 구독 · 가격">
+<section class="sec" id="webmall" data-corner="webmall" data-search-title="AI 홈페이지 제작 · 업종별 견적 50 · 요청 키트 · 수정 요청 · 업종 맞춤 · 맞춤 시스템 · 팀 구독 · 랜딩페이지 · 기업 홈페이지 · 자동화 홈페이지 · 관리 구독 · 가격">
   <div class="u-wrap">
     <div class="sec-head">
       <p class="eyebrow">AI 홈페이지 제작</p>
@@ -1733,12 +1772,150 @@ html[data-theme=dark] body #webmall .wm-promise b,html[data-theme=dark] body #we
       <li><b>인테리어·시공</b>시공 사례 · 무료 실측 신청</li>
       <li><b>숙박·여행</b>객실 · 요금표 · 예약 연결</li>
     </ul>
+    <h3 class="wm-h2" id="wm-kit-h">업종별 견적 · 자료 요청 키트 (50개 업종)</h3>
+    <p class="wm-kit-lead">업종을 고르고 단계를 고르면 맞는 상품과 가격, 추가 상품, 미리 준비할 자료(10·20·30개)가 나옵니다. 필요한 추가 상품에 체크하면 예상 금액이 바로 계산됩니다.</p>
+    <div class="wm-kit" id="wm-kit">
+      <div class="wm-kit-ctrl">
+        <label>업종 <select id="wk-ind" aria-label="업종 선택"></select></label>
+        <div class="wm-kit-tier" role="radiogroup" aria-label="제작 단계">
+          <label><input type="radio" name="wk-tier" value="10" checked> 베이직 · 자료 10개</label>
+          <label><input type="radio" name="wk-tier" value="20"> 스탠다드 · 자료 20개</label>
+          <label><input type="radio" name="wk-tier" value="30"> 프리미엄 · 자료 30개</label>
+        </div>
+      </div>
+      <div class="wm-kit-body">
+        <div class="wm-kit-col">
+          <div class="wm-kit-prod" id="wk-prod" aria-live="polite"></div>
+          <h4>추가 상품 (이 업종용)</h4>
+          <ul class="wm-kit-opts" id="wk-add"></ul>
+          <h4>공통 옵션</h4>
+          <ul class="wm-kit-opts" id="wk-opt"></ul>
+          <p class="wm-kit-total" id="wk-total" aria-live="polite"></p>
+        </div>
+        <div class="wm-kit-col">
+          <h4 id="wk-kit-title">준비할 자료</h4>
+          <ol class="wm-kit-list" id="wk-list"></ol>
+          <p class="wm-kit-fine">비밀번호·주민등록번호·카드 번호는 보내지 마십시오. 사진은 직접 찍었거나 사용 허락을 받은 것만 써 주십시오.</p>
+        </div>
+      </div>
+      <div class="wm-kit-act">
+        <button type="button" class="wm-kbtn pri" id="wk-mail">이 키트로 제작 요청 보내기</button>
+        <button type="button" class="wm-kbtn" id="wk-down">키트 내려받기(.txt)</button>
+        <button type="button" class="wm-kbtn" id="wk-consult">상담 신청 칸에 넣기</button>
+      </div>
+      <p class="wm-kit-fine" id="wk-msg" role="status" aria-live="polite"></p>
+    </div>
+
+    <h3 class="wm-h2" id="wm-fix-h">홈페이지 수정 요청 창</h3>
+    <p class="wm-kit-lead">만들어 드린 홈페이지에서 바꿀 곳을 적어 주십시오. 보내기를 누르면 메일 앱에 내용이 채워져 열리고, 메일을 보내면 접수됩니다.</p>
+    <div class="wm-kit" id="wm-fix">
+      <div class="wm-fix-form">
+        <label>홈페이지 주소 <input id="wf-url" maxlength="120" placeholder="예: https://우리회사.kr/about"></label>
+        <label>주문 번호 또는 상호 <input id="wf-order" maxlength="40" placeholder="예: WEB 02 / 행복세무회계"></label>
+        <label>담당자 이름 <input id="wf-name" maxlength="20" autocomplete="name"></label>
+        <label>회신 받을 연락처 <input id="wf-contact" maxlength="60" autocomplete="email" placeholder="이메일 또는 휴대폰"></label>
+        <label>무엇을 바꿀까요 <select id="wf-kind"><option>글자(문구) 수정</option><option>사진 교체</option><option>색·디자인</option><option>메뉴·페이지 추가</option><option>가격·영업시간 변경</option><option>기능(예약·결제·폼)</option><option>오류·깨짐</option><option>기타</option></select></label>
+        <label>화면 <select id="wf-dev"><option>PC와 휴대폰 모두</option><option>PC</option><option>휴대폰</option></select></label>
+        <label>급한 정도 <select id="wf-urg"><option>보통 (2영업일)</option><option>급함 (1영업일)</option></select></label>
+        <label class="wide">바꿀 내용 <textarea id="wf-msg" rows="4" maxlength="1000" placeholder="예: 회사 소개 두 번째 줄 '2015년'을 '2014년'으로, 메인 사진을 첨부한 사진으로"></textarea></label>
+      </div>
+      <p class="wm-kit-fine" id="wf-warn" role="status" aria-live="polite"></p>
+      <div class="wm-kit-act"><button type="button" class="wm-kbtn pri" id="wf-send">수정 요청 보내기</button><button type="button" class="wm-kbtn" id="wf-copy">내용 복사</button></div>
+      <p class="wm-kit-fine">접수 메일 <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> · 상품에 포함된 횟수 안의 수정은 무료, 넘으면 1회 2만 원 · 관리 구독(WEB 04)과 팀 구독은 구독 조건대로 처리합니다. 바꿀 사진은 메일에 첨부해 주십시오.</p>
+      <ul class="wm-kit-log" id="wf-log" aria-label="이 브라우저에서 보낸 수정 요청"></ul>
+    </div>
     <p class="wm-note">도메인(주소) 등록비는 실비로 따로 듭니다(.kr 기준 연 2만 원 안팎). 쇼핑몰 결제·회원 기능은 별도 견적입니다. 계약 전 상담에서 범위와 일정을 확정하고, 환불은 아래 환불 정책을 따릅니다.<br>
     시장 자료: <a href="https://kmong.com/prices/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91" rel="noopener" target="_blank">크몽 홈페이지 제작 비용 정보</a> · <a href="https://www.hostinger.com/blog/ai-website-builder-statistics" rel="noopener" target="_blank">Hostinger AI 빌더 통계 2026 (Precedence Research 인용)</a></p>
   </div>
 </section>
 <script id="webmall-js">
 (function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('#webmall [data-wm]');if(!a)return;var m=document.getElementById('cMsg');if(m){var t='[홈페이지 제작 상담] '+a.getAttribute('data-wm')+'\n업종: \n원하는 오픈 시기: ';if(!m.value||m.value.indexOf('[홈페이지 제작 상담]')===0)m.value=t;}});})();
+</script>
+<script id="webmall-kit-js">
+var WK={
+/* 상품 3단: 베이직(키트 10) · 스탠다드(키트 20) · 프리미엄(키트 30) — 가격 단위 만 원, VAT 별도 */
+P:{1:['WEB 01 바로 오픈 1페이지',39,'1회','3영업일'],2:['WEB 02 회사 홈페이지 10페이지',99,'1회','7영업일'],3:['WEB 03 일하는 자동화 홈페이지',199,'+ 월 9.9만 원 운영','14영업일'],5:['WEB 05 업종 맞춤 매출형 홈페이지',390,'1회','21영업일'],6:['WEB 06 맞춤 시스템 홈페이지',700,'부터 · 견적','6~8주']},
+/* 공통 옵션 [이름, 가격(만 원), 단위] */
+OPT:[['추가 페이지',7,'장당'],['영문판(전체)',30,'1개 언어'],['로고 새로 만들기',15,'1회'],['사진 보정',1,'장당'],['게시판(공지·후기)',15,'1회'],['예약 기능 연결',20,'1회'],['결제 기능 연결',30,'1회'],['회원 가입·로그인',40,'1회'],['카카오 채널 상담 버튼',5,'1회'],['블로그 글 자동 발행',5,'월'],['GIP 보안관 보안 점검',10,'1회'],['급행 제작(기간 절반)',30,'1회']],
+/* 공통 자료 항목 */
+C10:['상호(회사·가게 이름)','대표자 이름·사업자등록번호','대표 전화·이메일·주소','로고 파일(없으면 "없음")','대표 사진 5장 이상(직접 찍은 사진)','회사·가게 소개 3줄','주요 상품·서비스 목록과 가격','영업·상담 시간','원하는 색과 참고 사이트 1~3곳','도메인(주소) 보유 여부'],
+C20:['자주 받는 질문 5개와 답','고객 후기 3개(게시 동의 받은 것)'],
+C30:['예약·결제 서비스 계정 이름(비밀번호는 보내지 마십시오)','홈페이지 관리 담당자 이름·연락처','연결할 사내 프로그램·엑셀 목록','외국어판 원문 또는 번역 담당 여부','개인정보 담당자 이름','통신판매업 신고번호(온라인 판매 시)','오픈 후 3개월 목표 숫자(문의·예약 건수)','경쟁·참고 업체 3곳','쓰면 안 되는 표현·브랜드 규칙','오픈 희망일'],
+G:[
+ {g:'외식',add:[['네이버 플레이스·지도 연결',5],['메뉴판 QR 페이지',5],['배달앱 주문 버튼 모음',3]],i:['메뉴 사진(메뉴별 1장)','원산지 표시 내용','주차·좌석 수·단체석 정보','네이버 플레이스 주소','휴무일·브레이크 타임'],
+  L:[['음식점',1,5,['대표 메뉴 3개와 이야기','단체 예약 조건','포장 가능 여부'],['단체 예약 신청서',10]],['카페·베이커리',1,5,['시즌 메뉴 계획','원두·재료 원산지','케이크 사전 주문 조건'],['케이크 사전 주문 페이지',15]],['술집·주점',1,3,['안주 메뉴판','대관 조건','미성년자 출입 안내 문구'],['대관 문의서',10]],['배달 전문점',1,3,['배달 가능 지역','최소 주문 금액','배달앱 매장 링크'],['배달 지역 지도',8]],['케이터링·도시락',2,5,['최소 주문 수량','납품 가능 지역·시간','단체 견적 기준'],['단체 견적 계산기',20]]]},
+ {g:'뷰티·운동',add:[['시술·수업 전후 사진 갤러리',10],['쿠폰·회원권 안내 페이지',7],['인스타그램 피드 연결',5]],i:['시술·수업 메뉴와 가격표','담당자(원장·강사) 소개와 사진','전후 사진(고객 게시 동의 받은 것)','예약 방법(전화·네이버·앱)','주차·위치 안내'],
+  L:[['미용실',1,5,['디자이너별 소개','펌·염색 소요 시간','첫 방문 혜택'],['디자이너 지정 예약',15]],['네일·속눈썹',1,3,['디자인 샘플 사진 20장','유지 기간 안내','재방문 주기'],['디자인 갤러리 분류',8]],['피부관리실',1,3,['관리 코스 구성','사용 제품 정보','주의 사항(의료 행위 아님 문구)'],['코스 비교표',8]],['헬스·PT',2,5,['트레이너 자격·경력','회원권 종류','시설 사진'],['무료 체험 신청서',10]],['필라테스·요가',2,5,['수업 시간표','강사 자격','그룹·개인 수업 가격'],['수업 시간표 자동 표시',15]]]},
+ {g:'교육',add:[['수강 상담 신청서',10],['시간표·반 편성 표',10],['수강 후기 게시판',15]],i:['과목·반 구성과 수강료','강사 소개와 경력','시간표','합격·성과 자료(근거 있는 것만)','상담 신청 방법'],
+  L:[['입시학원',2,5,['학년별 반 구성','설명회 일정','교재 목록'],['설명회 신청 페이지',15]],['영어·외국어학원',2,5,['레벨 테스트 방법','원어민 강사 소개','온라인 수업 여부'],['레벨 테스트 신청서',10]],['예체능학원',1,3,['수업 영상·사진','대회·공연 일정','악기·도구 대여 여부'],['공연·작품 갤러리',10]],['코딩·IT교육',2,5,['커리큘럼 단계','수료 작품 예시','장비 준비물'],['커리큘럼 단계 안내',10]],['공부방·과외',1,3,['지도 과목·학년','수업 방식(1:1·소그룹)','위치(동 단위)'],['무료 상담 예약',8]]]},
+ {g:'전문 서비스',add:[['상담 예약 캘린더',15],['서류 체크리스트 페이지',10],['칼럼·자료실 게시판',15]],i:['업무 분야 목록','자격·등록 번호','상담 비용 안내','담당 전문가 소개','방문·화상 상담 방법'],
+  L:[['세무회계',2,5,['기장·신고 서비스 범위','업종별 경험','수수료 기준'],['종합소득세 준비 서류 안내',8]],['노무',2,5,['자문·대행 범위','4대 보험 업무','분쟁 대응 범위'],['근로계약서 점검 신청',10]],['법률사무소',2,5,['주요 업무 분야','변호사 소개','광고 규정 준수 문구 확인'],['사건 상담 접수서',15]],['특허·변리',2,5,['출원 분야','진행 단계 안내','비용 구조'],['출원 절차 안내',10]],['행정사',1,3,['대행 업무 목록','필요 서류','처리 기간'],['서류 대행 신청서',10]]]},
+ {g:'의료·돌봄',add:[['의료광고 문구 사전 점검',15],['진료·이용 시간표',7],['오시는 길·주차 안내',5]],i:['진료·서비스 과목','의료진·담당자 소개(면허 정보)','진료 시간·휴진일','비급여 항목 가격 공개 내용','의료광고 심의 필요 여부 확인'],
+  L:[['치과',2,5,['진료 과목별 설명','장비 소개','의료광고 심의필 번호'],['진료 예약 요청서',15]],['한의원',2,5,['진료 분야','한약 처방 안내','의료광고 심의필 번호'],['진료 예약 요청서',15]],['동물병원',2,5,['진료 동물 종류','응급 진료 여부','입원 시설'],['응급 연락 안내 고정 버튼',5]],['요양원·주간보호',2,5,['입소·이용 조건','하루 일과','급식 식단 예시'],['입소 상담 신청서',10]],['약국',1,3,['영업시간·공휴일 운영','취급 품목 안내','주차 여부'],['공휴일 영업 알림',5]]]},
+ {g:'부동산·건설',add:[['시공·매물 사례 갤러리',10],['무료 실측·상담 신청',10],['견적 요청서',15]],i:['시공·매물 사례 사진 10장','면허·등록 번호','서비스 지역','진행 절차','하자 보수(A/S) 기준'],
+  L:[['공인중개사',1,5,['중개사무소 등록번호','주력 지역·매물 종류','중개 보수 안내'],['매물 목록 페이지',20]],['인테리어',2,5,['평형별 시공 사례','공정 일정 예시','자재 등급'],['평형별 견적 계산기',25]],['건축·시공',2,6,['건설업 면허','주요 실적','안전 관리 체계'],['실적 지도',15]],['이사·청소',1,3,['서비스 종류와 가격 기준','작업 인원','보험 가입 여부'],['견적 사진 업로드 요청서',10]],['조경·시설관리',2,5,['관리 범위','계약 형태(월·연)','작업 사진'],['정기 관리 계약 안내',8]]]},
+ {g:'제조·B2B',add:[['제품 사양표(PDF 내려받기)',10],['견적 요청서(B2B)',15],['영문 회사 소개서 페이지',20]],i:['제품군과 사양','인증서(ISO 등)','주요 설비','납품 실적(공개 가능한 것)','영업 담당자 연락처'],
+  L:[['기계·부품',2,6,['가공 가능 범위·공차','소재 종류','최소 주문 수량'],['도면 업로드 견적 요청',20]],['식품 제조',2,5,['품목 제조 보고','HACCP 등 인증','OEM 가능 여부'],['OEM 문의서',15]],['화학·소재',2,6,['물질안전보건자료(MSDS) 공개 범위','용도별 제품','포장 단위'],['MSDS 자료실',15]],['전자·전기',2,6,['인증(KC 등)','주요 부품 사양','A/S 체계'],['제품 비교표',15]],['포장·인쇄',2,5,['인쇄 방식','종이·소재 견본','최소 수량·납기'],['수량별 단가표',15]]]},
+ {g:'유통·쇼핑',add:[['상품 상세페이지(1개)',15],['스마트스토어·쿠팡 연결 버튼',5],['정기 배송 안내 페이지',10]],i:['상품 목록과 가격','상품 사진(상품당 3장)','배송비·배송 기간','교환·환불 기준','통신판매업 신고번호'],
+  L:[['온라인 쇼핑몰',2,6,['상품 분류 구조','재고 관리 방식','결제 수단'],['장바구니·결제 연결',40]],['꽃집',1,3,['상품 사진 20장','당일 배송 가능 지역','기념일 예약 조건'],['기념일 예약 주문서',10]],['가구·인테리어소품',2,5,['제품 치수·소재','쇼룸 위치','배송·설치 조건'],['치수 비교표',10]],['농수산 직판',1,5,['산지·생산자 소개','수확 시기','택배 가능 기간'],['예약 판매 안내',10]],['수입·도매',2,6,['취급 브랜드 권리 확인','도매 조건','사업자 회원 기준'],['사업자 전용 가격 보기',40]]]},
+ {g:'여행·여가',add:[['객실·시설 갤러리',10],['요금표·성수기 달력',10],['예약 서비스 연결',20]],i:['객실·시설 사진 20장','요금과 성수기 기준','입·퇴실 시간','환불 규정','주변 즐길 거리'],
+  L:[['펜션·민박',1,5,['객실별 인원·구성','바비큐 등 부대시설','반려동물 동반 여부'],['객실 비교표',8]],['호텔·게스트하우스',2,5,['객실 등급','조식 여부','외국어 안내 필요 언어'],['외국어 객실 안내',20]],['캠핑장',1,5,['사이트 배치도','장비 대여 목록','매너 타임 규칙'],['사이트 배치도 지도',10]],['여행사',2,5,['여행업 등록번호','상품 일정표','보증보험 정보'],['여행 상품 일정표',15]],['스튜디오·사진관',1,3,['촬영 상품 구성','샘플 사진 30장','보정·원본 제공 기준'],['촬영 예약 달력',15]]]},
+ {g:'IT·기타',add:[['서비스 소개 영상 페이지',10],['자료 내려받기(소개서)',8],['뉴스레터 신청',10]],i:['서비스 한 줄 설명','주요 기능 목록','고객·파트너 로고(사용 허락 받은 것)','팀 소개','문의·도입 절차'],
+  L:[['IT 스타트업',2,6,['요금제','데모 화면','투자·지원 이력(공개 가능한 것)'],['데모 신청서',15]],['출판·콘텐츠',1,5,['도서·콘텐츠 목록','저자 소개','구매처 링크'],['도서 소개 페이지',10]],['비영리·협회',2,5,['설립 목적·연혁','회원 가입 조건','후원 계좌 공개 여부'],['회원 가입 신청서',15]],['자동차 정비',1,3,['정비 항목과 가격','정비 자격','보험 수리 여부'],['정비 예약 신청서',10]],['웨딩·행사',2,5,['행사 패키지','장소 사진','계약금·환불 규정'],['행사 견적 요청서',15]]]}
+]};
+
+(function(){
+  var $=function(id){return document.getElementById(id)};if(!$('wm-kit'))return;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function won(m){return m>=1?(m%1?m.toFixed(1):m)+'만 원':Math.round(m*10000).toLocaleString('ko-KR')+'원'}
+  var IND=[];WK.G.forEach(function(g,gi){g.L.forEach(function(l){IND.push({g:g,name:l[0],b:l[1],p:l[2],items:l[3],sig:l[4]})})});
+  var sel=$('wk-ind');sel.innerHTML=WK.G.map(function(g){return '<optgroup label="'+esc(g.g)+'">'+g.L.map(function(l){return '<option>'+esc(l[0])+'</option>'}).join('')+'</optgroup>'}).join('');
+  function cur(){var n=sel.value;return IND.filter(function(x){return x.name===n})[0]}
+  function tier(){var r=document.querySelector('input[name=wk-tier]:checked');return r?+r.value:10}
+  function prodOf(it,t){var k=t===10?it.b:(t===20?3:(it.p<5?5:it.p));return WK.P[k]}
+  function kitItems(it,t){var L=WK.C10.slice();if(t>=20)L=L.concat(it.g.i,it.items,WK.C20);if(t>=30)L=L.concat(WK.C30);return L}
+  function addsOf(it){return [[it.sig[0],it.sig[1],'1회',1]].concat(it.g.add.map(function(a){return [a[0],a[1],'1회',0]}))}
+  function render(){
+    var it=cur(),t=tier(),p=prodOf(it,t),rec=(it.p<5?20:30);
+    $('wk-prod').innerHTML='<small>'+esc(it.g.g)+' · '+esc(it.name)+(t===rec?' · <b class="rec">이 업종 추천 단계</b>':'')+'</small><strong>'+esc(p[0])+'</strong><span class="pr">'+won(p[1])+' <em>'+esc(p[2])+'</em></span><span class="tm">'+esc(p[3])+' · VAT 별도</span>';
+    $('wk-add').innerHTML=addsOf(it).map(function(a,i){return '<li><label><input type="checkbox" data-p="'+a[1]+'" data-n="'+esc(a[0])+'"> '+esc(a[0])+(a[3]?' <i>업종 전용</i>':'')+'</label><span>'+won(a[1])+'</span></li>'}).join('');
+    $('wk-opt').innerHTML=WK.OPT.map(function(o){return '<li><label><input type="checkbox" data-p="'+o[1]+'" data-u="'+esc(o[2])+'" data-n="'+esc(o[0])+'"> '+esc(o[0])+'</label><span>'+won(o[1])+' / '+esc(o[2])+'</span></li>'}).join('');
+    var L=kitItems(it,t);$('wk-kit-title').textContent='준비할 자료 '+L.length+'개 — '+(t===10?'베이직':t===20?'스탠다드':'프리미엄');
+    $('wk-list').innerHTML=L.map(function(x,i){return '<li><label><input type="checkbox" data-k="'+i+'"> '+esc(x)+'</label></li>'}).join('');
+    total();
+  }
+  function picks(){return [].slice.call(document.querySelectorAll('#wk-add input:checked,#wk-opt input:checked')).map(function(c){return [c.getAttribute('data-n'),+c.getAttribute('data-p'),c.getAttribute('data-u')||'1회']})}
+  function total(){
+    var it=cur(),p=prodOf(it,tier()),once=p[1],mon=p[0].indexOf('WEB 03')===0?9.9:0;
+    picks().forEach(function(x){if(x[2]==='월')mon+=x[1];else once+=x[1]});
+    var ready=document.querySelectorAll('#wk-list input:checked').length,all=document.querySelectorAll('#wk-list input').length;
+    $('wk-total').innerHTML='예상 금액 <b>'+won(once)+(p[0].indexOf('WEB 06')===0?'부터':'')+'</b>'+(mon?' + 월 '+won(mon):'')+' <small>(VAT 별도 · 장당·페이지당 옵션은 1개 기준 · 도메인 실비 별도)</small><br><small>준비된 자료 '+ready+' / '+all+'</small>';
+  }
+  function text(){
+    var it=cur(),t=tier(),p=prodOf(it,t),L=kitItems(it,t),ck=[].slice.call(document.querySelectorAll('#wk-list input')).map(function(c){return c.checked});
+    var out=['[GIP 홈페이지 제작 요청 키트]','업종: '+it.g.g+' > '+it.name,'단계: '+(t===10?'베이직':t===20?'스탠다드':'프리미엄')+' (자료 '+t+'개)','상품: '+p[0]+' — '+won(p[1])+' '+p[2]+' · '+p[3]+' · VAT 별도'];
+    var pk=picks();out.push('추가 상품·옵션: '+(pk.length?pk.map(function(x){return x[0]+' '+won(x[1])+(x[2]==='월'?'/월':'')}).join(', '):'없음'));
+    out.push(($('wk-total').innerText||$('wk-total').textContent).replace(/\n+/g,' / ').replace(/[ \t]+/g,' '),'','준비할 자료 (☑ 준비됨 / ☐ 아직)');
+    L.forEach(function(x,i){out.push((ck[i]?'☑ ':'☐ ')+(i+1)+'. '+x)});
+    out.push('','※ 비밀번호·주민등록번호·카드 번호는 보내지 마십시오.','GIP 비즈오토 · bizauto.co.kr');return out.join('\n');
+  }
+  sel.addEventListener('change',render);
+  [].slice.call(document.querySelectorAll('input[name=wk-tier]')).forEach(function(r){r.addEventListener('change',render)});
+  $('wm-kit').addEventListener('change',function(e){if(e.target.type==='checkbox')total()});
+  $('wk-down').addEventListener('click',function(){var b=new Blob([text()],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='홈페이지_요청키트_'+cur().name.replace(/[^\w가-힣]/g,'')+'_'+tier()+'.txt';document.body.appendChild(a);a.click();a.remove();$('wk-msg').textContent='키트를 내려받았습니다. 자료를 채워 메일로 보내 주시면 됩니다.'});
+  $('wk-mail').addEventListener('click',function(){var it=cur();$('wk-msg').textContent='메일 앱이 열립니다. 사진·로고 파일을 첨부해 보내 주십시오.';location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[홈페이지 제작 요청] '+it.name+' / 자료 '+tier()+'개 키트')+'&body='+encodeURIComponent(text())});
+  $('wk-consult').addEventListener('click',function(){var m=$('cMsg');if(m){m.value=text().slice(0,1500);location.hash='#consult';$('wk-msg').textContent='상담 신청 칸에 넣었습니다.'}});
+  render();window.GIPWebKit={render:render,text:text};
+
+  /* 홈페이지 수정 요청 */
+  function v(id){return ($(id).value||'').trim()}
+  function body(){return ['[홈페이지 수정 요청]','주소: '+v('wf-url'),'주문·상호: '+v('wf-order'),'담당자: '+v('wf-name'),'회신 연락처: '+v('wf-contact'),'종류: '+$('wf-kind').value+' / 화면: '+$('wf-dev').value,'급한 정도: '+$('wf-urg').value,'','바꿀 내용:',v('wf-msg')].join('\n')}
+  function ok(){if(!v('wf-order')||!v('wf-contact')||!v('wf-msg')){$('wf-warn').textContent='주문 번호(또는 상호), 연락처, 바꿀 내용을 적어 주십시오.';return false}$('wf-warn').textContent='';return true}
+  function log(){try{var L=JSON.parse(localStorage.getItem('gipWebFix')||'[]');$('wf-log').innerHTML=L.slice(-5).reverse().map(function(r){return '<li>'+esc(r.d)+' · '+esc(r.o)+' · '+esc(r.k)+' — 메일 앱으로 보냄</li>'}).join('')}catch(e){}}
+  $('wf-send').addEventListener('click',function(){if(!ok())return;try{var L=JSON.parse(localStorage.getItem('gipWebFix')||'[]');L.push({d:new Date().toLocaleString('ko-KR'),o:v('wf-order'),k:$('wf-kind').value});localStorage.setItem('gipWebFix',JSON.stringify(L.slice(-20)))}catch(e){}log();$('wf-warn').textContent='메일 앱이 열립니다. 내용 확인 후 보내기를 누르면 접수됩니다. 메일 앱이 없으면 "내용 복사"로 붙여 보내 주십시오.';location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[홈페이지 수정요청] '+v('wf-order')+' / '+$('wf-kind').value)+'&body='+encodeURIComponent(body())});
+  $('wf-copy').addEventListener('click',function(){if(!ok())return;(navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(body()):Promise.reject()).then(function(){$('wf-warn').textContent='복사했습니다. news@dailypress.co.kr 로 붙여 보내 주십시오.'},function(){$('wf-warn').textContent='복사가 막혀 있습니다. 내용을 직접 선택해 복사해 주십시오.'})});
+  log();
+})();
 </script>
 <!--/gip-webmall-->
 <!--gip-admall-->
