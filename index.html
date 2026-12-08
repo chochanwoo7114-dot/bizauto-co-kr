@@ -1009,6 +1009,7 @@ html body .to-top.on{opacity:1;pointer-events:auto}
       <a data-gnb href="#tools">도구</a>
       <a data-gnb href="#rules">규칙</a>
       <a data-gnb href="#webmall">홈페이지 제작</a>
+      <a data-gnb href="#admall">광고 제작</a>
       <a data-gnb href="#research">리서치</a>
       <a data-gnb href="#gip-guard">보안</a>
       <a data-gnb href="#consult">상담</a>
@@ -1682,6 +1683,325 @@ html[data-theme=dark] body #webmall .wm-for,html[data-theme=dark] body #webmall 
 (function(){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('#webmall [data-wm]');if(!a)return;var m=document.getElementById('cMsg');if(m){var t='[홈페이지 제작 상담] '+a.getAttribute('data-wm')+'\n업종: \n원하는 오픈 시기: ';if(!m.value||m.value.indexOf('[홈페이지 제작 상담]')===0)m.value=t;}});})();
 </script>
 <!--/gip-webmall-->
+<!--gip-admall-->
+<style id="admall-css">
+html body #admall .am-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+html body #admall .am-card{position:relative;display:flex;flex-direction:column;border:1px solid #d7dee6;border-radius:14px;padding:18px 16px 16px;background:#fff;color:#14202c}
+html body #admall .am-card.best{border:2px solid var(--brand,#1F9D57)}
+html body #admall .am-tag{position:absolute;top:-11px;left:14px;background:var(--brand,#1F9D57);color:#fff;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:99px}
+html body #admall .am-no{font:700 .8rem/1 ui-monospace,monospace;color:#6b7b8c;letter-spacing:.06em;margin:0}
+html body #admall .am-card h3{margin:6px 0 4px;font-size:1.1rem;color:#14202c}
+html body #admall .am-price{font-size:1.45rem;font-weight:800;margin:6px 0 0;color:#14202c}
+html body #admall .am-price small{font-size:.82rem;font-weight:600;color:#5b6b7b}
+html body #admall .am-sub{margin:2px 0 10px;font-size:.84rem;color:#5b6b7b}
+html body #admall .am-card ul{margin:0 0 14px;padding-left:18px;line-height:1.6;font-size:.9rem;color:#24323f}
+html body #admall .am-btn{margin-top:auto;display:block;text-align:center;padding:10px 12px;border-radius:10px;background:#14202c;color:#fff;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:.95rem}
+html body #admall .am-card.best .am-btn,html body #admall .am-btn.pri{background:var(--brand,#1F9D57)}
+html body #admall .am-btn:focus-visible,html body #admall button:focus-visible,html body #admall input:focus-visible,html body #admall select:focus-visible,html body #admall textarea:focus-visible{outline:3px solid #f5b400;outline-offset:2px}
+html body #admall h3.am-h{margin:34px 0 6px;font-size:1.25rem}
+html body #admall .am-lead{margin:0 0 14px;color:#4a5a6a}
+html body #admall table.am-t{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff;color:#14202c}
+html body #admall table.am-t th,html body #admall table.am-t td{border-bottom:1px solid #e2e8ee;padding:9px 10px;text-align:left;vertical-align:top}
+html body #admall table.am-t th{background:#f3f6f9}
+html body #admall .am-tool{border:1px solid #d7dee6;border-radius:16px;background:#fbfcfd;padding:18px;color:#14202c}
+html body #admall .am-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+html body #admall .am-form label{display:flex;flex-direction:column;gap:5px;font-size:.88rem;font-weight:600;color:#24323f}
+html body #admall .am-form input,html body #admall .am-form select,html body #admall .am-form textarea{font:inherit;font-weight:400;padding:9px 10px;border:1px solid #c5ced8;border-radius:9px;background:#fff;color:#14202c}
+html body #admall .am-row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px;align-items:center}
+html body #admall .am-row .am-btn{margin-top:0;display:inline-block}
+html body #admall .am-warn{color:#a0400b;font-size:.86rem;min-height:1.2em;margin:6px 0 0}
+html body #admall .am-copies{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:14px 0}
+html body #admall .am-copy{border:1px solid #d7dee6;border-radius:12px;padding:12px;background:#fff;font-size:.9rem}
+html body #admall .am-copy b{display:block;font-size:1rem;margin-bottom:4px}
+html body #admall .am-shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:10px}
+html body #admall .am-shot{margin:0;text-align:center;font-size:.8rem;color:#4a5a6a}
+html body #admall .am-shot canvas{width:100%;height:auto;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.12);background:#eee;display:block;margin-bottom:6px}
+html body #admall .am-shot button{font:inherit;font-size:.8rem;padding:5px 9px;border-radius:7px;border:1px solid #c5ced8;background:#fff;cursor:pointer;color:#14202c}
+html body #admall .am-vid{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;margin-top:14px}
+html body #admall .am-vid canvas,html body #admall .am-vid video{width:200px;height:auto;border-radius:10px;background:#111}
+html body #admall .am-prog{height:8px;background:#e2e8ee;border-radius:99px;overflow:hidden;width:220px}
+html body #admall .am-prog i{display:block;height:100%;width:0;background:var(--brand,#1F9D57)}
+html body #admall .am-steps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none;counter-reset:s}
+html body #admall .am-steps li{counter-increment:s;background:#eef4f0;border:1px solid #cfe5d6;border-radius:99px;padding:5px 12px;font-size:.86rem;color:#1d4a2e}
+html body #admall .am-steps li:before{content:counter(s) ". ";font-weight:700}
+html body #admall .am-list{margin:10px 0 0;padding-left:18px;font-size:.88rem;color:#24323f}
+html body #admall .am-fine{font-size:.82rem;color:#5b6b7b;line-height:1.6;margin:12px 0 0}
+html[data-theme=dark] body #admall .am-card,html[data-theme=dark] body #admall .am-tool,html[data-theme=dark] body #admall table.am-t,html[data-theme=dark] body #admall .am-copy{background:#16202a;color:#e7edf3;border-color:#2c3a48}
+html[data-theme=dark] body #admall .am-card h3,html[data-theme=dark] body #admall .am-price{color:#f2f6fa}
+html[data-theme=dark] body #admall table.am-t th{background:#1d2935}
+html[data-theme=dark] body #admall .am-card ul,html[data-theme=dark] body #admall .am-form label,html[data-theme=dark] body #admall .am-list{color:#cfd9e2}
+html[data-theme=dark] body #admall .am-sub,html[data-theme=dark] body #admall .am-lead,html[data-theme=dark] body #admall .am-fine,html[data-theme=dark] body #admall .am-shot{color:#a9b7c4}
+</style>
+<section class="sec" id="admall" data-corner="admall" data-search-title="AI 광고 제작 · 제품 사진 한 장 · 광고 이미지 · 광고 영상 · 구독 · 수정 요청">
+  <div class="u-wrap">
+    <div class="sec-head">
+      <p class="eyebrow">AI 광고 제작</p>
+      <div>
+        <h2>제품 사진 한 장으로 광고 이미지부터 영상까지</h2>
+        <p>사진을 받으면 AI가 광고 기획과 문구를 쓰고, 이미지와 짧은 영상을 만들고, 사람이 검수한 뒤 SNS 예약 게시까지 이어 드립니다. 상위 노출 보장이나 선결제 장기 계약은 하지 않습니다.</p>
+      </div>
+    </div>
+    <ol class="am-steps" aria-label="제작 순서"><li>제품 사진 1장</li><li>광고 기획·문구 3안</li><li>광고 이미지 3가지 크기</li><li>15초 세로 영상</li><li>사람 검수</li><li>SNS 예약 게시</li></ol>
+
+    <div class="am-grid">
+      <article class="am-card">
+        <p class="am-no">AD 01</p><h3>광고 이미지 세트</h3>
+        <p class="am-price">9만 9천 원 <small>1회</small></p><p class="am-sub">2영업일 · VAT 별도</p>
+        <ul><li>광고 문구 3안</li><li>이미지 9장(정사각·세로·스토리 × 3안)</li><li>배경 연출 컷 3장</li><li>수정 2회</li></ul>
+        <a class="am-btn" href="#consult" data-am="AD 01 광고 이미지 세트 (9만 9천 원)">이 상품 상담하기</a>
+      </article>
+      <article class="am-card best"><span class="am-tag">추천 구성</span>
+        <p class="am-no">AD 02</p><h3>이미지 + 숏폼 영상 세트</h3>
+        <p class="am-price">19만 원 <small>1회</small></p><p class="am-sub">3영업일 · VAT 별도</p>
+        <ul><li>AD 01 구성 전부</li><li>15초 세로 영상 2편(릴스·쇼츠용)</li><li>영상 자막·배경 음악</li><li>수정 3회</li></ul>
+        <a class="am-btn" href="#consult" data-am="AD 02 이미지 + 숏폼 영상 세트 (19만 원)">이 상품 상담하기</a>
+      </article>
+      <article class="am-card">
+        <p class="am-no">AD 03</p><h3>상세페이지 세트</h3>
+        <p class="am-price">29만 원 <small>1회</small></p><p class="am-sub">5영업일 · VAT 별도</p>
+        <ul><li>스마트스토어·쿠팡용 상세페이지 1장</li><li>대표 썸네일 5장</li><li>구매 전 질문 정리(자주 묻는 질문)</li><li>수정 3회</li></ul>
+        <a class="am-btn" href="#consult" data-am="AD 03 상세페이지 세트 (29만 원)">이 상품 상담하기</a>
+      </article>
+      <article class="am-card">
+        <p class="am-no">AD 04</p><h3>출시 캠페인 2주 패키지</h3>
+        <p class="am-price">39만 원 <small>1회</small></p><p class="am-sub">7영업일 · VAT 별도</p>
+        <ul><li>이미지 18장 + 영상 4편</li><li>2주 게시 일정표</li><li>인스타·페이스북 예약 게시 10회</li><li>2주 뒤 반응 보고서</li></ul>
+        <a class="am-btn" href="#consult" data-am="AD 04 출시 캠페인 2주 패키지 (39만 원)">이 상품 상담하기</a>
+      </article>
+    </div>
+
+    <h3 class="am-h">매달 새 광고가 필요하면 — 구독</h3>
+    <table class="am-t">
+      <thead><tr><th scope="col">구독</th><th scope="col">월 요금 (VAT 별도)</th><th scope="col">매달 받는 것</th><th scope="col">해지</th></tr></thead>
+      <tbody>
+        <tr><td><b>AD 라이트</b></td><td>14만 9천 원</td><td>이미지 12장 · 15초 영상 2편 · SNS 예약 게시 8회 · 월간 반응 보고</td><td rowspan="2">다음 달부터, 위약금 없음</td></tr>
+        <tr><td><b>AD 프로</b></td><td>29만 원</td><td>이미지 24장 · 15초 영상 6편 · SNS 예약 게시 16회 · 월간 반응 보고 · 문구 시험(A/B) 2회</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="am-h">추가 상품</h3>
+    <table class="am-t">
+      <thead><tr><th scope="col">추가 상품</th><th scope="col">가격 (VAT 별도)</th><th scope="col">내용</th></tr></thead>
+      <tbody>
+        <tr><td>추가 수정</td><td>1회 2만 원</td><td>포함된 수정 횟수를 넘긴 경우</td></tr>
+        <tr><td>영상 1편 추가</td><td>4만 9천 원</td><td>15초 세로 영상, 자막 포함</td></tr>
+        <tr><td>외국어 광고</td><td>1개 언어 5만 원</td><td>영어·일본어·중국어 문구로 같은 세트 다시 만들기</td></tr>
+        <tr><td>광고 운영 대행</td><td>광고비의 15% (월 최소 20만 원)</td><td>메타·네이버 광고 세팅과 주간 보고. 광고비는 고객 계정에서 직접 결제</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="am-h" id="adtool-h">무료로 먼저 해 보기 — 광고 자동 제작기</h3>
+    <p class="am-lead">사진 한 장과 몇 줄을 넣으면 광고 문구 3안, 이미지 9장, 15초 세로 영상을 이 화면에서 바로 만듭니다. 사진은 서버로 보내지 않고 이 브라우저 안에서만 처리합니다.</p>
+    <div class="am-tool" id="adtool">
+      <form class="am-form" id="am-form" novalidate>
+        <label>제품 사진 <input type="file" id="am-photo" accept="image/*"></label>
+        <label>제품 이름 <input id="am-name" maxlength="24" placeholder="예: 수제 딸기잼"></label>
+        <label>가장 큰 장점 한 줄 <input id="am-point" maxlength="40" placeholder="예: 국산 딸기 92%, 설탕은 절반"></label>
+        <label>가격·혜택 (선택) <input id="am-price" maxlength="30" placeholder="예: 첫 구매 20% 할인"></label>
+        <label>누구에게 <select id="am-who"><option>일반 소비자</option><option>사장님</option><option>직장인</option><option>부모</option><option>학생</option><option>어르신</option></select></label>
+        <label>분위기 <select id="am-tone"><option value="trust">믿음직한</option><option value="warm">따뜻한</option><option value="bold">강렬한</option><option value="premium">고급스러운</option></select></label>
+        <label>브랜드 색 <input type="color" id="am-color" value="#1F9D57"></label>
+        <label>회사·가게 이름 <input id="am-brand" maxlength="20" placeholder="예: 행복농원"></label>
+      </form>
+      <p class="am-warn" id="am-warn" role="status" aria-live="polite"></p>
+      <div class="am-row">
+        <button type="button" class="am-btn pri" id="am-make">광고 만들기</button>
+        <button type="button" class="am-btn" id="am-sample">예시로 채워 보기</button>
+        <button type="button" class="am-btn" id="am-all" disabled>이미지 9장 모두 받기</button>
+      </div>
+      <div class="am-copies" id="am-copies" aria-live="polite"></div>
+      <div class="am-shots" id="am-shots"></div>
+      <div class="am-vid" id="am-vidbox" hidden>
+        <canvas id="am-vcanvas" width="1080" height="1920" aria-label="15초 광고 영상 미리보기"></canvas>
+        <div>
+          <p style="margin:0 0 8px;font-weight:700">15초 세로 영상 (릴스·쇼츠용)</p>
+          <div class="am-row"><button type="button" class="am-btn pri" id="am-rec">영상 만들기 (15초)</button></div>
+          <div class="am-prog" aria-hidden="true"><i id="am-bar"></i></div>
+          <p class="am-fine" id="am-vmsg">버튼을 누르면 15초 동안 녹화한 뒤 내려받기 버튼이 생깁니다.</p>
+          <p id="am-dl"></p>
+        </div>
+      </div>
+      <p class="am-fine">광고 문구에 '최고·1위·최초·100%·보장' 같은 표현이 있으면 경고합니다(표시·광고법 위반 위험). 사람 얼굴·타사 로고가 들어간 사진은 쓰지 마십시오. 전문 검수와 배경 연출, 음악이 들어간 완성본은 위 유료 상품으로 만들어 드립니다.</p>
+    </div>
+
+    <h3 class="am-h" id="adfix-h">고객 수정 요청 창</h3>
+    <p class="am-lead">받으신 광고에서 고칠 곳을 적어 보내 주십시오. 보내기를 누르면 메일 앱에 내용이 채워져 열리고, 메일을 보내면 접수됩니다.</p>
+    <div class="am-tool" id="adfix">
+      <form class="am-form" id="af-form" novalidate>
+        <label>주문 번호 또는 상품명 <input id="af-order" maxlength="40" placeholder="예: AD 02 / 행복농원"></label>
+        <label>담당자 이름 <input id="af-name" maxlength="20" autocomplete="name"></label>
+        <label>회신 받을 연락처 <input id="af-contact" maxlength="60" autocomplete="email" placeholder="이메일 또는 휴대폰"></label>
+        <label>고칠 소재 <select id="af-target"><option>광고 문구</option><option>이미지(정사각)</option><option>이미지(세로)</option><option>이미지(스토리)</option><option>영상</option><option>상세페이지</option><option>게시 일정</option><option>기타</option></select></label>
+        <label>문구 안 번호 <select id="af-variant"><option>전체</option><option>1안</option><option>2안</option><option>3안</option></select></label>
+        <label>급한 정도 <select id="af-urgent"><option>보통 (2영업일)</option><option>급함 (1영업일)</option></select></label>
+        <label style="grid-column:1/-1">무엇을 어떻게 바꿀까요 <textarea id="af-msg" rows="4" maxlength="800" placeholder="예: 2안 제목을 '설탕 절반'으로 바꾸고 배경을 흰색으로 해 주세요"></textarea></label>
+      </form>
+      <p class="am-warn" id="af-warn" role="status" aria-live="polite"></p>
+      <div class="am-row"><button type="button" class="am-btn pri" id="af-send">수정 요청 보내기</button><button type="button" class="am-btn" id="af-copy">내용 복사</button></div>
+      <p class="am-fine">접수 메일: <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> · 상품마다 정한 횟수 안의 수정은 무료이고, 넘으면 1회 2만 원입니다. 참고 사진은 메일에 첨부해 주십시오.</p>
+      <ul class="am-list" id="af-log" aria-label="이 브라우저에서 보낸 수정 요청"></ul>
+    </div>
+  </div>
+</section>
+<script id="admall-js">
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  if(!$('adtool'))return;
+  /* 상품 버튼 → 상담 칸 */
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('#admall [data-am]');if(!a)return;var m=$('cMsg');if(m&&(!m.value||m.value.indexOf('[광고 제작 상담]')===0))m.value='[광고 제작 상담] '+a.getAttribute('data-am')+'\n제품: \n원하는 게시 시작일: ';});
+
+  var BAN=['최고','1위','일위','최초','100%','보장','무조건','완치','유일','특효','부작용 없'];
+  var FONT='"Pretendard Variable",Pretendard,"Noto Sans KR","Apple SD Gothic Neo",sans-serif';
+  var img=null,copies=[],shots=[];
+  function val(id){return ($(id).value||'').trim()}
+  function hexToRgb(h){h=h.replace('#','');return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)]}
+  function shade(h,k){var c=hexToRgb(h);return 'rgb('+c.map(function(v){return Math.max(0,Math.min(255,Math.round(v*k)))}).join(',')+')'}
+
+  $('am-photo').addEventListener('change',function(){var f=this.files&&this.files[0];if(!f)return;var u=URL.createObjectURL(f);var i=new Image();i.onload=function(){img=i;};i.src=u;});
+
+  function placeholder(){
+    var c=document.createElement('canvas');c.width=900;c.height=900;var x=c.getContext('2d');
+    var g=x.createLinearGradient(0,0,900,900);g.addColorStop(0,'#f6e7d8');g.addColorStop(1,'#e9c7a6');x.fillStyle=g;x.fillRect(0,0,900,900);
+    x.fillStyle='#c0392b';x.beginPath();x.ellipse(450,470,210,250,0,0,Math.PI*2);x.fill();
+    x.fillStyle='#fff';x.fillRect(300,180,300,90);x.fillStyle='#7a4a2a';x.fillRect(300,170,300,30);
+    x.fillStyle='rgba(255,255,255,.85)';x.font='700 64px '+FONT;x.textAlign='center';x.fillText('JAM',450,500);
+    var i=new Image();i.src=c.toDataURL();return i;
+  }
+
+  function makeCopies(){
+    var n=val('am-name')||'우리 제품',p=val('am-point')||'한 번 써 보면 차이를 압니다',pr=val('am-price'),w=$('am-who').value,b=val('am-brand')||n;
+    var who={'일반 소비자':'매일','사장님':'사장님','직장인':'퇴근길','부모':'아이에게','학생':'공부할 때','어르신':'부모님께'}[w]||'';
+    var cta=pr?pr:'지금 확인하기';
+    return [
+      {k:'1안 · 문제 해결',h:w==='사장님'?'사장님, 아직도 고민하세요?':(who+' 고민, 이걸로 끝'),s:n+' — '+p,c:cta},
+      {k:'2안 · 장점 강조',h:p,s:n+(b&&b!==n?' — '+b.split('·')[0].trim():''),c:cta},
+      {k:'3안 · 질문형',h:'왜 다들 '+n+josa(n)+' 고를까요?',s:p,c:pr?pr:'답은 사진에 있습니다'}
+    ];
+  }
+  function check(cs){
+    var all=cs.map(function(c){return c.h+' '+c.s+' '+c.c}).join(' ');
+    var hit=BAN.filter(function(w){return all.indexOf(w)>-1});
+    $('am-warn').textContent=hit.length?('주의: "'+hit.join('", "')+'" 표현은 근거 없이 쓰면 표시·광고법 위반 위험이 있습니다. 바꿔 쓰기를 권합니다.'):'';
+  }
+  function wrap(x,t,maxW){
+    var lines=[],line='';
+    t.split(' ').forEach(function(word){
+      var test=line?line+' '+word:word;
+      if(x.measureText(test).width<=maxW){line=test;return}
+      if(line)lines.push(line);
+      if(x.measureText(word).width<=maxW){line=word;return}
+      var buf='';for(var i=0;i<word.length;i++){var tt=buf+word[i];if(x.measureText(tt).width>maxW){lines.push(buf);buf=word[i]}else buf=tt}
+      line=buf;
+    });
+    if(line)lines.push(line);return lines;
+  }
+  function cover(x,im,dx,dy,dw,dh,zoom){
+    zoom=zoom||1;var ia=im.width/im.height,sa=dw/dh,fit=(ia/sa<0.8||ia/sa>1.7);
+    var r=Math.max(dw/im.width,dh/im.height)*zoom,w=im.width*r,h=im.height*r;
+    x.save();x.beginPath();x.rect(dx,dy,dw,dh);x.clip();
+    if(fit){x.filter='blur(28px) brightness(.75)';x.drawImage(im,dx+(dw-w)/2-40,dy+(dh-h)/2-40,w+80,h+80);x.filter='none';
+      var r2=Math.min(dw*0.86/im.width,dh*0.86/im.height)*(0.94+(zoom-1)*0.5),w2=im.width*r2,h2=im.height*r2;
+      x.shadowColor='rgba(0,0,0,.35)';x.shadowBlur=30;x.shadowOffsetY=12;x.drawImage(im,dx+(dw-w2)/2,dy+(dh-h2)/2,w2,h2);x.shadowColor='transparent';}
+    else x.drawImage(im,dx+(dw-w)/2,dy+(dh-h)/2,w,h);
+    x.restore();
+  }
+  function draw(cv,cp,opt){
+    opt=opt||{};var x=cv.getContext('2d'),W=cv.width,H=cv.height,col=$('am-color').value,tone=$('am-tone').value;
+    var dark=tone==='premium'||tone==='bold';
+    x.fillStyle=dark?'#101418':'#fbf8f3';x.fillRect(0,0,W,H);
+    var tall=H>W*1.4,ph=Math.round(H*0.6),k=tall?1.18:1;
+    cover(x,opt.img||img,0,0,W,ph,opt.zoom);
+    var g=x.createLinearGradient(0,ph*0.55,0,ph);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,dark?'rgba(16,20,24,1)':'rgba(251,248,243,1)');x.fillStyle=g;x.fillRect(0,ph*0.55,W,ph*0.45+2);
+    x.fillStyle=col;x.fillRect(0,0,W,Math.round(W*0.012));
+    var pad=Math.round(W*0.075),a=opt.alpha==null?1:opt.alpha,f=1,y,hl,sl,hs,ss,cs,ct,cw,chh,cy;
+    for(var tries=0;tries<8;tries++){
+      y=ph+Math.round(W*0.02);x.font='800 '+(hs=Math.round(W*(tone==='bold'?0.085:0.074)*k*f))+'px '+FONT;hl=wrap(x,opt.h||cp.h,W-pad*2).slice(0,3);y+=hl.length*hs*1.22+Math.round(W*0.012);
+      x.font='500 '+(ss=Math.round(W*0.042*k*f))+'px '+FONT;sl=wrap(x,opt.s||cp.s,W-pad*2).slice(0,2);y+=sl.length*ss*1.35;
+      cs=Math.round(W*0.042*Math.max(f,0.85));chh=cs*2.1;cy=H-pad-chh-Math.round(W*0.06);
+      if(cy>=y+Math.round(W*0.02))break;f*=0.9;
+    }
+    x.globalAlpha=a;x.textAlign='left';x.textBaseline='top';y=ph+Math.round(W*0.02);
+    x.font='800 '+hs+'px '+FONT;x.fillStyle=dark?'#ffffff':'#14202c';hl.forEach(function(l){x.fillText(l,pad,y);y+=hs*1.22});
+    y+=Math.round(W*0.012);x.font='500 '+ss+'px '+FONT;x.fillStyle=dark?'#c9d3dc':'#4a5a6a';sl.forEach(function(l){x.fillText(l,pad,y);y+=ss*1.35});
+    x.font='800 '+cs+'px '+FONT;ct=opt.c||cp.c;cw=x.measureText(ct).width+cs*1.6;
+    x.fillStyle=col;var rr=chh/2;x.beginPath();x.moveTo(pad+rr,cy);x.arcTo(pad+cw,cy,pad+cw,cy+chh,rr);x.arcTo(pad+cw,cy+chh,pad,cy+chh,rr);x.arcTo(pad,cy+chh,pad,cy,rr);x.arcTo(pad,cy,pad+cw,cy,rr);x.fill();
+    x.fillStyle='#fff';x.textBaseline='middle';x.fillText(ct,pad+cs*0.8,cy+chh/2);
+    x.font='700 '+Math.round(W*0.03)+'px '+FONT;x.fillStyle=dark?'#8fa0b0':shade(col,0.7);x.textAlign='right';x.textBaseline='bottom';
+    x.fillText(val('am-brand')||val('am-name')||'',W-pad,H-Math.round(W*0.04));
+    x.globalAlpha=1;
+  }
+  var SIZES=[['정사각 1080×1080',1080,1080],['세로 1080×1350',1080,1350],['스토리 1080×1920',1080,1920]];
+  function dl(cv,name){var a=document.createElement('a');a.download=name;a.href=cv.toDataURL('image/png');document.body.appendChild(a);a.click();a.remove();}
+
+  function make(){
+    if(!img){img=placeholder();}
+    var go=function(){
+      copies=makeCopies();check(copies);
+      $('am-copies').innerHTML=copies.map(function(c){return '<div class="am-copy"><small>'+c.k+'</small><b>'+esc(c.h)+'</b>'+esc(c.s)+'<br><small>버튼: '+esc(c.c)+'</small></div>'}).join('');
+      var box=$('am-shots');box.innerHTML='';shots=[];
+      copies.forEach(function(cp,ci){SIZES.forEach(function(sz){
+        var cv=document.createElement('canvas');cv.width=sz[1];cv.height=sz[2];draw(cv,cp);
+        var fig=document.createElement('figure');fig.className='am-shot';fig.appendChild(cv);
+        var cap=document.createElement('figcaption');cap.textContent=(ci+1)+'안 · '+sz[0];fig.appendChild(cap);
+        var bt=document.createElement('button');bt.type='button';bt.textContent='받기';var nm='광고_'+(ci+1)+'안_'+sz[1]+'x'+sz[2]+'.png';bt.addEventListener('click',function(){dl(cv,nm)});fig.appendChild(bt);
+        box.appendChild(fig);shots.push([cv,nm]);
+      })});
+      $('am-all').disabled=false;$('am-vidbox').hidden=false;preview(3.9);
+    };
+    if(img.complete&&img.naturalWidth)go();else img.onload=go;
+  }
+  function josa(w){var c=w.charCodeAt(w.length-1);if(c<0xAC00||c>0xD7A3)return '을(를)';return (c-0xAC00)%28?'을':'를'}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+  /* 15초 영상: 장면 4개 */
+  function scene(t){
+    var cp=copies[0]||makeCopies()[0],c2=copies[1]||cp,c3=copies[2]||cp,pr=val('am-price');
+    if(t<4)return{cp:cp,zoom:1+t*0.03,h:cp.h,s:cp.s,c:cp.c,a:Math.min(1,t*1.5)};
+    if(t<8)return{cp:c2,zoom:1.12+(t-4)*0.02,h:c2.h,s:c2.s,c:c2.c,a:Math.min(1,(t-4)*1.5)};
+    if(t<12)return{cp:c3,zoom:1.2-(t-8)*0.03,h:c3.h,s:c3.s,c:c3.c,a:Math.min(1,(t-8)*1.5)};
+    return{cp:cp,zoom:1.08,h:(val('am-name')||'지금 만나 보세요'),s:val('am-brand')||'',c:pr||'지금 확인하기',a:Math.min(1,(t-12)*1.5)};
+  }
+  function preview(t){var sc=scene(t);draw($('am-vcanvas'),sc.cp,{zoom:sc.zoom,h:sc.h,s:sc.s,c:sc.c,alpha:sc.a});}
+  function record(){
+    var cv=$('am-vcanvas');if(!cv.captureStream||!window.MediaRecorder){$('am-vmsg').textContent='이 브라우저는 영상 녹화를 지원하지 않습니다. 크롬이나 엣지에서 열어 주십시오.';return;}
+    var types=['video/mp4;codecs=avc1','video/mp4','video/webm;codecs=vp9','video/webm'],type=types.filter(function(t){return MediaRecorder.isTypeSupported(t)})[0]||'';
+    var st=cv.captureStream(30),rec=new MediaRecorder(st,type?{mimeType:type,videoBitsPerSecond:6e6}:undefined),chunks=[];
+    rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+    var ext=(type.indexOf('mp4')>-1)?'mp4':'webm';
+    rec.onstop=function(){var blob=new Blob(chunks,{type:type||'video/webm'}),u=URL.createObjectURL(blob);
+      $('am-dl').innerHTML='';var a=document.createElement('a');a.href=u;a.download='광고영상_15초.'+ext;a.className='am-btn pri';a.textContent='영상 받기 ('+ext+')';$('am-dl').appendChild(a);
+      $('am-vmsg').textContent=ext==='webm'?'완성. webm 형식은 유튜브에 바로 올릴 수 있고, 인스타그램은 mp4로 바꿔 올리십시오.':'완성. 릴스·쇼츠에 바로 올릴 수 있습니다.';$('am-rec').disabled=false;window.__amVideo=blob;};
+    $('am-rec').disabled=true;$('am-vmsg').textContent='녹화 중… 15초 걸립니다.';
+    var t0=performance.now();rec.start(250);
+    (function loop(){var t=(performance.now()-t0)/1000;if(t>=15){preview(14.99);$('am-bar').style.width='100%';setTimeout(function(){rec.stop()},120);return}preview(t);$('am-bar').style.width=(t/15*100)+'%';requestAnimationFrame(loop)})();
+  }
+
+  $('am-make').addEventListener('click',make);
+  $('am-sample').addEventListener('click',function(){$('am-name').value='수제 딸기잼';$('am-point').value='국산 딸기 92%, 설탕은 절반';$('am-price').value='첫 구매 20% 할인';$('am-brand').value='행복농원';$('am-tone').value='warm';$('am-color').value='#C0392B';img=null;make();});
+  $('am-all').addEventListener('click',function(){shots.forEach(function(s,i){setTimeout(function(){dl(s[0],s[1])},i*350)})});
+  $('am-rec').addEventListener('click',record);
+  window.GIPAdMaker={make:make,record:record,setImage:function(i){img=i}};
+
+  /* 수정 요청 창 */
+  function body(){return ['[광고 수정 요청]','주문·상품: '+val('af-order'),'담당자: '+val('af-name'),'회신 연락처: '+val('af-contact'),'고칠 소재: '+$('af-target').value+' / '+$('af-variant').value,'급한 정도: '+$('af-urgent').value,'','요청 내용:',val('af-msg')].join('\n')}
+  function ok(){
+    if(!val('af-order')||!val('af-contact')||!val('af-msg')){$('af-warn').textContent='주문 번호(또는 상품명), 연락처, 요청 내용을 적어 주십시오.';return false}
+    $('af-warn').textContent='';return true;
+  }
+  function log(){try{var L=JSON.parse(localStorage.getItem('gipAdFix')||'[]');$('af-log').innerHTML=L.slice(-5).reverse().map(function(r){return '<li>'+esc(r.d)+' · '+esc(r.o)+' · '+esc(r.t)+' — 메일 앱으로 보냄</li>'}).join('')}catch(e){}}
+  $('af-send').addEventListener('click',function(){
+    if(!ok())return;
+    var sub='[수정요청] '+val('af-order')+' / '+$('af-target').value;
+    try{var L=JSON.parse(localStorage.getItem('gipAdFix')||'[]');L.push({d:new Date().toLocaleString('ko-KR'),o:val('af-order'),t:$('af-target').value});localStorage.setItem('gipAdFix',JSON.stringify(L.slice(-20)))}catch(e){}
+    log();$('af-warn').textContent='메일 앱이 열립니다. 내용 확인 후 보내기를 누르면 접수됩니다. 메일 앱이 없으면 "내용 복사"로 붙여 보내 주십시오.';
+    location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body());
+  });
+  $('af-copy').addEventListener('click',function(){if(!ok())return;var t=body();(navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t):Promise.reject()).then(function(){$('af-warn').textContent='복사했습니다. news@dailypress.co.kr 로 붙여 보내 주십시오.'},function(){$('af-warn').textContent='복사가 막혀 있습니다. 내용을 직접 선택해 복사해 주십시오.'});});
+  log();
+})();
+</script>
+<!--/gip-admall-->
+
 
 <section class="sec" id="research" data-corner="research-links" data-search-title="GIP 리서치 연결 · 정책자금 Q-Lens MegaSector">
   <div class="u-wrap">
