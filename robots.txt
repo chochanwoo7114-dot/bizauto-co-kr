@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://bizauto.co.kr/sitemap.xml
+
+#DaumWebMasterTool:93880cdc9b33e7d47e5639411b10cafd38421345a17c6de8d42aed2b66044384:uEwY9d4V/BGPkzpGIDivrQ==
